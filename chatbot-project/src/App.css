@@ -1,0 +1,23 @@
+  .send-button {
+      background-color: rgb(25, 135, 84);
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      margin-left: 10px;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+  }
+
+
+.app-container {
+    max-width: 600px;
+    margin-left:auto;
+    margin-right:auto;
+
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+}
+
+
